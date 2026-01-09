@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\student\\Desktop\\FastKartAuth\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|c:\\users\\student\\desktop\\fastkartauth\\fastkartauth\\views\\basket\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|solutionrelative:fastkartauth\\views\\basket\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|c:\\users\\student\\desktop\\fastkartauth\\fastkartauth\\controllers\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|solutionrelative:fastkartauth\\controllers\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|c:\\users\\student\\desktop\\fastkartauth\\fastkartauth\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|solutionrelative:fastkartauth\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|c:\\users\\student\\desktop\\fastkartauth\\fastkartauth\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|solutionrelative:fastkartauth\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|c:\\users\\student\\desktop\\fastkartauth\\fastkartauth\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|solutionrelative:fastkartauth\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|c:\\users\\student\\desktop\\fastkartauth\\fastkartauth\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|solutionrelative:fastkartauth\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Migrations\\20260109055520_PriceAdded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FastKartAuth\\Migrations\\20260109055520_PriceAdded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|c:\\users\\student\\desktop\\fastkartauth\\fastkartauth\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|solutionrelative:fastkartauth\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Migrations\\20260109051936_ProductAdded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FastKartAuth\\Migrations\\20260109051936_ProductAdded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|c:\\users\\student\\desktop\\fastkartauth\\fastkartauth\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|solutionrelative:fastkartauth\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|c:\\users\\student\\desktop\\fastkartauth\\fastkartauth\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|solutionrelative:fastkartauth\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|c:\\users\\student\\desktop\\fastkartauth\\fastkartauth\\models\\basketitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|solutionrelative:fastkartauth\\models\\basketitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|c:\\users\\student\\desktop\\fastkartauth\\fastkartauth\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|solutionrelative:fastkartauth\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|c:\\users\\student\\desktop\\fastkartauth\\fastkartauth\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C15EA9A6-DB27-4E34-9066-A9CADB2BF211}|FastKartAuth\\FastKartAuth.csproj|solutionrelative:fastkartauth\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 281,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260109055520_PriceAdded.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Migrations\\20260109055520_PriceAdded.cs",
+              "RelativeDocumentMoniker": "FastKartAuth\\Migrations\\20260109055520_PriceAdded.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Migrations\\20260109055520_PriceAdded.cs",
+              "RelativeToolTip": "FastKartAuth\\Migrations\\20260109055520_PriceAdded.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T05:55:20.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "FastKartAuth\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "FastKartAuth\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAIwA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:43:24.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "FastKartAuth\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "FastKartAuth\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAA0CAAAAAAAAAAAAwCACAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T05:04:03.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "FastKartAuth\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Models\\Product.cs",
+              "RelativeToolTip": "FastKartAuth\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:44:15.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260109051936_ProductAdded.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Migrations\\20260109051936_ProductAdded.cs",
+              "RelativeDocumentMoniker": "FastKartAuth\\Migrations\\20260109051936_ProductAdded.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Migrations\\20260109051936_ProductAdded.cs",
+              "RelativeToolTip": "FastKartAuth\\Migrations\\20260109051936_ProductAdded.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T05:19:36.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FastKartAuth\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FastKartAuth\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAUwOoAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T04:47:55.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Views\\Basket\\Index.cshtml",
+              "RelativeDocumentMoniker": "FastKartAuth\\Views\\Basket\\Index.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Views\\Basket\\Index.cshtml*",
+              "RelativeToolTip": "FastKartAuth\\Views\\Basket\\Index.cshtml*",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAgwLgAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T04:47:25.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BasketController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Controllers\\BasketController.cs",
+              "RelativeDocumentMoniker": "FastKartAuth\\Controllers\\BasketController.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Controllers\\BasketController.cs",
+              "RelativeToolTip": "FastKartAuth\\Controllers\\BasketController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:49:49.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "FastKartAuth\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "FastKartAuth\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwBQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T08:30:07.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Contexts\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "FastKartAuth\\Contexts\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Contexts\\AppDbContext.cs",
+              "RelativeToolTip": "FastKartAuth\\Contexts\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T05:16:56.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "FastKartAuth\\Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Models\\AppUser.cs",
+              "RelativeToolTip": "FastKartAuth\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T05:16:11.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BasketItem.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Models\\BasketItem.cs",
+              "RelativeDocumentMoniker": "FastKartAuth\\Models\\BasketItem.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Models\\BasketItem.cs",
+              "RelativeToolTip": "FastKartAuth\\Models\\BasketItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T05:06:45.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "FastKartAuth\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "FastKartAuth\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T04:43:18.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "FastKartAuth\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\FastKartAuth\\FastKartAuth\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "FastKartAuth\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T04:43:17.461Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
